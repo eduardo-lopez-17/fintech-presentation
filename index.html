@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knightian Uncertainty vs. Risk</title>
+<meta name="description" content="30-minute group presentation: financial decision-making when you can't calculate probabilities.">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+<div id="viewport">
+<div id="deck">
+
+<!-- ============ 00–05 · AI TRANSPARENCY & PREP DISCLOSURE ============ -->
+
+<section class="slide title-slide" data-seg="0" data-speaker="Hayato" data-min="0.5">
+  <div class="title-wrap">
+    <p class="kicker">Group presentation · 30 minutes</p>
+    <h1>Knightian Uncertainty <span class="vs">vs.</span> Risk</h1>
+    <p class="subtitle">Financial decision-making when you can't calculate probabilities</p>
+    <div class="team">
+      <div class="member"><span class="av" style="--c:#5aa9ff">H</span><b>Hayato</b><small>Intro, Playbook &amp; Sources</small></div>
+      <div class="member"><span class="av" style="--c:#f5b83d">K</span><b>Krishiv</b><small>Hook &amp; Problem</small></div>
+      <div class="member"><span class="av" style="--c:#3ecf8e">C</span><b>Chloe</b><small>Analysis &amp; Frameworks</small></div>
+      <div class="member"><span class="av" style="--c:#c792ea">A</span><b>Angel</b><small>Class Activity</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-seg="0" data-speaker="Hayato" data-min="1">
+  <h2>How we used AI</h2>
+  <p class="lead">Every AI output was checked, edited or rejected by the team. The key decisions were ours.</p>
+  <div class="tool-grid">
+    <div class="tool-card">
+      <div class="tool-head"><span class="chip">Anthropic</span><h3>Claude Opus 5.5</h3></div>
+      <ul>
+        <li>Understanding the assignment and the topic (page 26)</li>
+        <li>Brainstorming and designing the class activity</li>
+        <li>Writing the activity documentation</li>
+        <li>Building the game code (<i>The $5M Fund</i>)</li>
+        <li>Turning our Google Doc into this web presentation</li>
+      </ul>
+      <p class="tag">Used in: Class activity · Website</p>
+    </div>
+    <div class="tool-card">
+      <div class="tool-head"><span class="chip">OpenAI</span><h3>GPT-6</h3></div>
+      <ul>
+        <li>Rewriting and expanding the background of the real-world application</li>
+        <li>Finding examples of currency hedging, currency swaps and real options</li>
+      </ul>
+      <p class="tag">Used in: Analysis</p>
+    </div>
+    <div class="tool-card human">
+      <div class="tool-head"><span class="chip">Team</span><h3>Human oversight</h3></div>
+      <ul>
+        <li>Chose which ideas to keep and which to drop</li>
+        <li>Verified examples against the course material</li>
+        <li>Tested the game on real phones before class</li>
+        <li>Wrote the final wording of every section</li>
+      </ul>
+      <p class="tag">Used in: Everything</p>
+    </div>
+  </div>
+  <p class="ai-other"><b>Other sections:</b> Hook &amp; Problem statement: no AI use declared. Entrepreneurial playbook: AI tool <span class="tbc">to be confirmed</span>.</p>
+</section>
+
+<section class="slide" data-seg="0" data-speaker="Hayato" data-min="1.5">
+  <h2>Prompt log</h2>
+  <p class="lead">The prompts that started our work, exactly as we wrote them.</p>
+  <div class="prompt-grid">
+    <div class="prompt">
+      <div class="prompt-meta"><span class="chip">Claude Opus 5.5</span> Class activity · original (Spanish)</div>
+      <blockquote lang="es">“Hola claude, necesitamos realizar una actividad de clase sobre un tema en especifico, quiero primero que entendamos que tenemos que hacer, luego proponemos ideas, y finalmente desarrollamos una idea hasta pulirla, te daré la información base del projecto, requisitos y el tema. El tema es el knightian uncertainity, en la pagina 26, es una presentacion en grupo, me tocará hacer el jueguito. Este es el docs que estamos usando para recabar la informacion, lo usaremos depsues para crear una pagina web o presentacion con IA no sé si puedas ver la estructura de la presentacion, deben ser 30 minutos max, está en la imagen que te pasé los requisitos”</blockquote>
+      <p class="attach">Sent with: the course PDF and a photo of the 30-minute presentation structure</p>
+    </div>
+    <div class="prompt">
+      <div class="prompt-meta"><span class="chip">Claude Opus 5.5</span> Class activity · English translation</div>
+      <blockquote>“Hi Claude, we need to do a class activity on a specific topic. First I want us to understand what we have to do, then propose ideas, and finally develop one idea until it is polished. I'll give you the project's base information, requirements and topic. The topic is Knightian uncertainty, on page 26; it is a group presentation and I will be doing the game. This is the doc we are using to gather information; we will use it later to create a web page or presentation with AI. I'm not sure if you can see the presentation structure; it must be 30 minutes max, and the requirements are in the image I sent you.”</blockquote>
+    </div>
+    <div class="prompt">
+      <div class="prompt-meta"><span class="chip">GPT-6</span> Analysis</div>
+      <blockquote>“rewrite this: Background: Globalization, then many firms choose to ‘go global’ to expand their capital base and to access a larger funding pool; Problem faced: FX risk, political risk.<br><br>give me some real world examples how companies use currency hedging, currency swap and real options to reduce FX risk and knightian uncertainty.”</blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-seg="0" data-speaker="Hayato" data-min="2">
+  <h2>Changelog: AI draft → our final version</h2>
+  <p class="lead">Where the AI was inaccurate, generic or incomplete, and how we corrected it.</p>
+  <table class="changelog">
+    <thead><tr><th>Area</th><th>AI draft</th><th>What we changed</th></tr></thead>
+    <tbody>
+      <tr><td>Topic fit</td><td>The course template pointed to CAGE and Hofstede frameworks</td><td>We flagged them as a poor fit for innovation finance and focused on risk vs. uncertainty and real options</td></tr>
+      <tr><td>Activity idea</td><td>Five separate ideas (two-round fund, Ellsberg urns, news cards, quiz, VC committees)</td><td>We <b>combined</b> the two-round fund with staged investment and surprise news</td></tr>
+      <tr><td>Game flow</td><td>The first explanation was too abstract</td><td>Rewritten step by step: $5M per round, invest part, see the news, invest the reserve</td></tr>
+      <tr><td>News card</td><td>Chosen by the presenter</td><td>Drawn <b>at random</b>, so nobody, not even us, can predict it</td></tr>
+      <tr><td>Results screen</td><td>Compared <b>averages</b>, which made going all-in look best</td><td>Shows the best and worst case of each strategy: “a reserve gives you a floor”</td></tr>
+      <tr><td>Game code</td><td>Looked correct, but untested</td><td>Phone testing found 3 bugs (demo config, cached files, nickname keyboard), all fixed</td></tr>
+      <tr><td>Analysis</td><td>GPT-6 background and examples included irrelevant information</td><td>Trimmed it, made the background precise and checked every example</td></tr>
+      <tr><td>Length</td><td>Our doc covered only about 20–22 minutes</td><td>We expanded the thin sections to fill 30 minutes</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ 05–10 · HOOK & PROBLEM STATEMENT ============ -->
+
+<section class="slide hero" data-seg="1" data-speaker="Krishiv" data-min="2">
+  <div class="hero-main">
+    <p class="kicker">Imagine this…</p>
+    <h1 class="money">You have <span>$5,000,000</span></h1>
+    <p class="subtitle">and two investment options.</p>
+    <div class="options">
+      <div class="option a">
+        <span class="opt-label">Option A</span>
+        <h3>A tested technology</h3>
+        <p>It has been tried before. Professionals can estimate its chances of success.</p>
+        <div class="stat"><b>Known</b><small>odds of success</small></div>
+      </div>
+      <div class="or">or</div>
+      <div class="option b">
+        <span class="opt-label">Option B</span>
+        <h3>Something completely new</h3>
+        <p>It has never existed. There is no data, so nobody can calculate the odds. It could go to <b>$0</b>, or become the next <b>billion-dollar</b> breakthrough.</p>
+        <div class="stat"><b>0</b><small>data points</small></div>
+      </div>
+    </div>
+    <p class="question">Which one would you choose?</p>
+  </div>
+  <aside class="join">
+    <div id="hook-qr" class="qr"></div>
+    <p><b>Join the game now</b><br>Scan, pick a nickname, and keep your phone ready for minute 18.</p>
+  </aside>
+</section>
+
+<section class="slide" data-seg="1" data-speaker="Krishiv" data-min="3">
+  <h2>The problem: when the odds can't be calculated</h2>
+  <p class="lead big">Under <b>Knightian uncertainty</b> there is not enough information to assign probabilities. The odds can't be estimated or calculated, so investors have nothing to plug into their models.</p>
+  <div class="problem-grid">
+    <div class="pcard"><span class="num">1</span><h3>Judgment replaces math</h3><p>Investors must rely on judgment, knowledge, experience and gut feeling instead of data.</p></div>
+    <div class="pcard"><span class="num">2</span><h3>Bias takes over</h3><p>Without hard numbers it is easy to be overconfident, follow other investors, or play it too safe.</p></div>
+    <div class="pcard"><span class="num">3</span><h3>Costly mistakes both ways</h3><p>Millions get wasted on bad ideas, and breakthroughs get passed over because they “seemed too uncertain”.</p></div>
+    <div class="pcard"><span class="num">4</span><h3>The wrong toolbox</h3><p>Traditional finance tools measure predictable risk. The biggest opportunities come from new technologies with zero track record.</p></div>
+  </div>
+  <p class="punch">When millions are on the line, guesswork isn't good enough. Investors need a smarter way to navigate the unknown.</p>
+</section>
+
+<!-- ============ 10–18 · APPLIED ANALYSIS & FRAMEWORKS ============ -->
+
+<section class="slide" data-seg="2" data-speaker="Chloe" data-min="1.5">
+  <h2>Risk vs. Knightian uncertainty</h2>
+  <table class="compare">
+    <thead><tr><th></th><th class="risk">Risk</th><th class="ku">Knightian uncertainty</th></tr></thead>
+    <tbody>
+      <tr><th>Definition</th><td>Possible outcomes and their probabilities can be identified or estimated</td><td>Future outcomes and their probabilities cannot be reliably predicted or measured</td></tr>
+      <tr><th>Based on</th><td>Historical data, market trends, statistical analysis</td><td>Lack of information, unpredictable events, unknown factors</td></tr>
+      <tr><th>Decision-making</th><td>Calculate the likelihood of losses and prepare strategies to manage them</td><td>Probabilities can't be calculated accurately, so decisions are much harder</td></tr>
+      <tr><th>Example</th><td>Exchange-rate movements (FX risk)</td><td>A sudden change in a foreign government's policy (political risk)</td></tr>
+      <tr class="shared"><th>In common</th><td colspan="2">Both involve uncertain future events that may affect business decisions and financial performance.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="slide" data-seg="2" data-speaker="Chloe" data-min="2">
+  <h2>Real-world case: going global</h2>
+  <p class="lead">Firms expand internationally to grow their capital base, reach larger funding pools and enter new markets. That exposes them to two very different threats.</p>
+  <div class="case-grid">
+    <div class="case risk">
+      <span class="badge">Measurable risk</span>
+      <h3>Foreign exchange (FX) risk</h3>
+      <p class="scenario">🇯🇵 → 🇺🇸 A Japanese company exports to the US and is paid in dollars.</p>
+      <div class="flow"><span>Yen strengthens</span><i>→</i><span>Fewer yen per dollar</span><i>→</i><span>Lower earnings</span></div>
+      <p>Historical exchange rates and financial models let firms <b>estimate</b> movements and their probabilities, although extreme moves can still surprise.</p>
+    </div>
+    <div class="case ku">
+      <span class="badge">Knightian uncertainty</span>
+      <h3>Political risk</h3>
+      <p class="scenario">🏭 A Japanese company builds a factory overseas.</p>
+      <div class="flow"><span>Sudden trade restrictions or new investment rules</span><i>→</i><span>Higher costs, disrupted production</span><i>→</i><span>Operations suspended</span></div>
+      <p>Unprecedented political events leave <b>no reliable data</b>, so firms cannot calculate their likelihood or financial consequences.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-seg="2" data-speaker="Chloe" data-min="1">
+  <h2>Impact on financial decisions</h2>
+  <div class="impact-grid">
+    <div class="icard"><span class="ico">📉</span><h3>Financial losses</h3><p>Unfavourable exchange rates or political shocks reduce profits.</p></div>
+    <div class="icard"><span class="ico">🌊</span><h3>Unpredictable cash flows</h3><p>Revenues, expenses and obligations become hard to forecast.</p></div>
+    <div class="icard"><span class="ico">⏸️</span><h3>Investment hesitation</h3><p>Firms hold back large commitments when future profitability is unclear.</p></div>
+    <div class="icard"><span class="ico">⚠️</span><h3>Business survival</h3><p>Shocks can exceed available resources and threaten long-term operations.</p></div>
+  </div>
+  <div class="takeaway">
+    <b>The key difference:</b> measurable risk allows probability-based calculations. Knightian uncertainty requires deciding <i>without pretending unknown probabilities are known</i>.
+  </div>
+</section>
+
+<section class="slide" data-seg="2" data-speaker="Chloe" data-min="1.5">
+  <h2>Tools for measurable risk, and where they stop working</h2>
+  <div class="tools2">
+    <div class="tool">
+      <h3>1 · Currency hedging <small>(forward contracts)</small></h3>
+      <p class="ex">A Japanese firm expects <b>US$1M in 3 months</b> and fears the yen will strengthen, so it locks in the exchange rate today.</p>
+      <p class="ok">✓ Predictable yen amount, fewer FX losses, easier planning</p>
+      <p class="no">✗ Can't stop a geopolitical conflict from causing extreme volatility in unhedged transactions or overseas operations</p>
+    </div>
+    <div class="tool">
+      <h3>2 · Currency swap <small>(long-term)</small></h3>
+      <p class="ex">A Japanese firm building a <b>US factory</b> needs long-term dollar financing but earns in yen, so it swaps yen obligations for dollar obligations.</p>
+      <p class="ok">✓ Financing currency matches business currency, lower long-term FX exposure</p>
+      <p class="no">✗ Can't stop a political crisis from disrupting the factory and its ability to pay</p>
+    </div>
+  </div>
+  <div class="takeaway">Hedging and swaps manage <b>risk</b>. They <b>cannot eliminate</b> Knightian uncertainty.</div>
+</section>
+
+<section class="slide" data-seg="2" data-speaker="Chloe" data-min="2">
+  <h2>Real options: deciding when you can't calculate</h2>
+  <p class="lead">Keep <b>the right, but not the obligation</b>, to act later, once you know more. Don't commit all your capital at once.</p>
+  <div class="options-diagram">
+    <div class="node start">Uncertain investment<small>e.g. a factory in a politically unstable country</small></div>
+    <div class="branches">
+      <div class="ro"><span class="ico">⏳</span><b>Wait</b><small>Defer until the political situation becomes clearer</small></div>
+      <div class="ro"><span class="ico">🧪</span><b>Test first</b><small>Sell through a small distribution network to learn demand</small></div>
+      <div class="ro"><span class="ico">🪜</span><b>Stage</b><small>Start with a small plant and expand only when milestones are hit</small></div>
+      <div class="ro"><span class="ico">🛑</span><b>Abandon</b><small>Stop if new restrictions make the project unviable</small></div>
+      <div class="ro"><span class="ico">🔀</span><b>Switch</b><small>Move to suppliers in another country if supply is disrupted</small></div>
+    </div>
+  </div>
+  <div class="rule">
+    <div><span class="risk">Risk</span> → probability-based tools (hedging, swaps)</div>
+    <div><span class="ku">Uncertainty</span> → flexibility and resilience (real options)</div>
+  </div>
+</section>
+
+<!-- ============ 18–24 · INTERACTIVE CLASS ACTIVITY ============ -->
+
+<section class="slide game-slide" data-seg="3" data-speaker="Angel" data-min="6">
+  <div class="game-bar">
+    <h2>The $5M Fund <small>Round 1: risk · Round 2: Knightian uncertainty</small></h2>
+    <div class="game-actions">
+      <button type="button" id="game-load">Reload game</button>
+      <a id="game-open" class="btn" target="_blank" rel="noopener">Open full screen ↗</a>
+    </div>
+  </div>
+  <div class="game-frame">
+    <iframe id="game" title="The $5M Fund game" allow="fullscreen; clipboard-write" loading="lazy"></iframe>
+    <div class="game-placeholder">The game loads when you reach this slide.</div>
+  </div>
+  <p class="game-note">Tip: click inside the game to use its ← → keys. Click the slide border (or use the ◀ ▶ buttons below) to go back to the slides. Plan B if Wi-Fi fails: play by teams.</p>
+</section>
+
+<!-- ============ 24–27 · ENTREPRENEURIAL PLAYBOOK ============ -->
+
+<section class="slide" data-seg="4" data-speaker="Hayato" data-min="2.5">
+  <h2>Entrepreneurial playbook</h2>
+  <div class="bridge">
+    <div><span class="risk">Round 1</span> Losing was bad luck, not bad judgment: the odds were known.</div>
+    <div><span class="ku">Round 2</span> All-in bets were exposed to news nobody could price.</div>
+    <div><span class="accent">Lesson</span> Don't guess the future. <b>Buy flexibility.</b></div>
+  </div>
+  <div class="callouts">
+    <div class="callout c1">
+      <span class="n">1</span>
+      <h3>Stage commitments as real options</h3>
+      <p>Treat big decisions as staged options, not irreversible all-at-once bets. Deploy capital in smaller tranches to test assumptions, and keep the option to expand, defer or abandon.</p>
+      <p class="link">🎮 Like holding a reserve before the news card</p>
+    </div>
+    <div class="callout c2">
+      <span class="n">2</span>
+      <h3>Lead with judgment and pre-set triggers</h3>
+      <p>Avoid false precision when probabilities can't be calculated. Set milestone triggers and stop-or-pivot rules <i>before</i> committing capital, so you react cleanly and avoid sunk-cost bias.</p>
+      <p class="link">🎯 Decide the rules before the news arrives</p>
+    </div>
+    <div class="callout c3">
+      <span class="n">3</span>
+      <h3>Protect execution flexibility</h3>
+      <p>Real options only create value if you can actually change course. Keep contracts, partnerships and team allocations modular so you can pivot or pull back smoothly.</p>
+      <p class="link">🧩 Flexibility on paper must be flexibility in practice</p>
+    </div>
+  </div>
+  <p class="anchor">Grounded in Townsend, Hunt &amp; Rady (2024): Knightian uncertainty sits at the limits of probability-based reasoning.</p>
+</section>
+
+<section class="slide recap" data-seg="4" data-speaker="Hayato" data-min="0.5">
+  <p class="kicker">Recap</p>
+  <h2>When you can't calculate the odds…</h2>
+  <div class="recap-list">
+    <div><span>1</span>Stage commitments with real options</div>
+    <div><span>2</span>Lead with judgment and pre-set triggers</div>
+    <div><span>3</span>Protect execution flexibility</div>
+  </div>
+</section>
+
+<!-- ============ 27–30 · Q&A ============ -->
+
+<section class="slide qa" data-seg="5" data-speaker="Hayato" data-speaker2="Everyone" data-min="3">
+  <div class="qa-main">
+    <h1>Questions?</h1>
+    <p class="subtitle">Ask us about risk, uncertainty, real options or the game.</p>
+  </div>
+  <div class="refs">
+    <h3>References</h3>
+    <p class="ref">Townsend, D. M., Hunt, R. A., &amp; Rady, J. (2024). Chance, probability, &amp; uncertainty at the edge of human reasoning: What is Knightian uncertainty? <i>Strategic Entrepreneurship Journal, 18</i>(3), 451–474. <a href="https://doi.org/10.1002/sej.1516" target="_blank" rel="noopener">https://doi.org/10.1002/sej.1516</a></p>
+    <h3>Appendix</h3>
+    <ul>
+      <li>Game source code: <a href="https://github.com/eduardo-lopez-17/juego-5m" target="_blank" rel="noopener">github.com/eduardo-lopez-17/juego-5m</a></li>
+      <li>AI tools: Claude Opus 5.5 (Anthropic), GPT-6 (OpenAI). See the prompt log and changelog in slides 3–4.</li>
+      <li>Hosting: GitHub Pages · Live votes: Firebase Realtime Database</li>
+    </ul>
+  </div>
+</section>
+
+</div>
+</div>
+
+<!-- ============ CONTROLS ============ -->
+<div id="hud">
+  <div id="progress"></div>
+  <div class="bar">
+    <div class="group nav">
+      <button type="button" id="prev" title="Previous (←)">◀</button>
+      <span id="counter">1 / 1</span>
+      <button type="button" id="next" title="Next (→)">▶</button>
+    </div>
+    <div class="group seginfo">
+      <span id="seg-name"></span>
+      <span id="plan"></span>
+    </div>
+    <div class="group timer">
+      <span id="clock">00:00</span><span class="of">/ 30:00</span>
+      <span id="pace"></span>
+      <button type="button" id="t-start" title="Start (S)">Start</button>
+      <button type="button" id="t-stop" title="Stop (S)">Stop</button>
+      <button type="button" id="t-reset" title="Reset">Reset</button>
+    </div>
+    <div class="group">
+      <button type="button" id="present" class="primary" title="Presentation mode (P)">Present</button>
+      <button type="button" id="help-btn" title="Shortcuts (?)">?</button>
+    </div>
+  </div>
+</div>
+
+<div id="mini-timer" title="Click to start or stop"></div>
+
+<div id="help" hidden>
+  <div class="help-box">
+    <h3>Keyboard shortcuts</h3>
+    <dl>
+      <dt>→ · Space · PageDown</dt><dd>Next slide</dd>
+      <dt>← · PageUp</dt><dd>Previous slide</dd>
+      <dt>Home / End</dt><dd>First / last slide</dd>
+      <dt>P</dt><dd>Presentation mode (full screen, hidden controls)</dd>
+      <dt>F</dt><dd>Full screen only</dd>
+      <dt>S</dt><dd>Start / stop the timer</dd>
+      <dt>Esc</dt><dd>Leave presentation mode</dd>
+    </dl>
+    <p>Add <code>?room=NAME</code> to the address to choose the game room (default: <code>class</code>).</p>
+    <button type="button" id="help-close">Close</button>
+  </div>
+</div>
+
+<script src="js/qrcode.js"></script>
+<script src="js/deck.js?v=2"></script>
+</body>
+</html>
