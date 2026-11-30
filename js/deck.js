@@ -3,9 +3,10 @@
 
   // ---------- configuration ----------
   // Where the game is hosted. The presentation never modifies the game; it only embeds it.
-  // eirenehome.me only serves http, so on that domain we use a same-origin path;
+  // On our own domains, use a same-origin path so it follows http/https;
   // anywhere else (e.g. opening the file locally) we use the full http address.
-  const GAME_BASE = location.hostname === 'eirenehome.me'
+  const SAME_HOST = ['eirenehome.me', 'www.eirenehome.me', 'eduardo-lopez-17.github.io'];
+  const GAME_BASE = SAME_HOST.includes(location.hostname)
     ? '/juego-5m/game/'
     : 'http://eirenehome.me/juego-5m/game/';
   const qs = new URLSearchParams(location.search);
