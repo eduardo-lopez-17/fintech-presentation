@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Knightian Uncertainty vs. Risk</title>
 <meta name="description" content="30-minute group presentation: financial decision-making when you can't calculate probabilities.">
-<link rel="stylesheet" href="css/style.css?v=2">
+<link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
 
@@ -51,6 +51,14 @@
       </ul>
       <p class="tag">Used in: Analysis</p>
     </div>
+    <div class="tool-card">
+      <div class="tool-head"><span class="chip">Google</span><h3>Gemini</h3></div>
+      <ul>
+        <li>Research for the entrepreneurial playbook</li>
+        <li>First draft of three recommendations for overseas entrepreneurs and MNE managers</li>
+      </ul>
+      <p class="tag">Used in: Playbook</p>
+    </div>
     <div class="tool-card human">
       <div class="tool-head"><span class="chip">Team</span><h3>Human oversight</h3></div>
       <ul>
@@ -62,7 +70,7 @@
       <p class="tag">Used in: Everything</p>
     </div>
   </div>
-  <p class="ai-other"><b>Other sections:</b> Hook &amp; Problem statement: no AI use declared. Entrepreneurial playbook: AI tool <span class="tbc">to be confirmed</span>.</p>
+  <p class="ai-other"><b>Other sections:</b> Hook &amp; Problem statement: no AI use declared.</p>
 </section>
 
 <section class="slide" data-seg="0" data-speaker="Hayato" data-min="1.5">
@@ -78,9 +86,15 @@
       <div class="prompt-meta"><span class="chip">Claude Opus 5.5</span> Class activity · English translation</div>
       <blockquote>“Hi Claude, we need to do a class activity on a specific topic. First I want us to understand what we have to do, then propose ideas, and finally develop one idea until it is polished. I'll give you the project's base information, requirements and topic. The topic is Knightian uncertainty, on page 26; it is a group presentation and I will be doing the game. This is the doc we are using to gather information; we will use it later to create a web page or presentation with AI. I'm not sure if you can see the presentation structure; it must be 30 minutes max, and the requirements are in the image I sent you.”</blockquote>
     </div>
+    <div class="prompt-stack">
     <div class="prompt">
       <div class="prompt-meta"><span class="chip">GPT-6</span> Analysis</div>
       <blockquote>“rewrite this: Background: Globalization, then many firms choose to ‘go global’ to expand their capital base and to access a larger funding pool; Problem faced: FX risk, political risk.<br><br>give me some real world examples how companies use currency hedging, currency swap and real options to reduce FX risk and knightian uncertainty.”</blockquote>
+    </div>
+    <div class="prompt">
+      <div class="prompt-meta"><span class="chip">Gemini</span> Entrepreneurial playbook</div>
+      <blockquote>“Based on the analysis results, please set out three actionable and highly effective recommendations for overseas entrepreneurs and managers of multinational companies to address the Knightian uncertainty that cannot be quantified.”</blockquote>
+    </div>
     </div>
   </div>
 </section>
@@ -98,6 +112,7 @@
       <tr><td>Results screen</td><td>Compared <b>averages</b>, which made going all-in look best</td><td>Shows the best and worst case of each strategy: “a reserve gives you a floor”</td></tr>
       <tr><td>Game code</td><td>Looked correct, but untested</td><td>Phone testing found 3 bugs (demo config, cached files, nickname keyboard), all fixed</td></tr>
       <tr><td>Analysis</td><td>GPT-6 background and examples included irrelevant information</td><td>Trimmed it, made the background precise and checked every example</td></tr>
+      <tr><td>Playbook</td><td>Gemini's recommendations were outdated or too general</td><td>Rewritten around the lecture topics, such as real options</td></tr>
       <tr><td>Length</td><td>Our doc covered only about 20–22 minutes</td><td>We expanded the thin sections to fill 30 minutes</td></tr>
     </tbody>
   </table>
@@ -305,7 +320,7 @@
     <h3>Appendix</h3>
     <ul>
       <li>Game source code: <a href="https://github.com/eduardo-lopez-17/juego-5m" target="_blank" rel="noopener">github.com/eduardo-lopez-17/juego-5m</a></li>
-      <li>AI tools: Claude Opus 5.5 (Anthropic), GPT-6 (OpenAI). See the prompt log and changelog in slides 3–4.</li>
+      <li>AI tools: Claude Opus 5.5 (Anthropic), GPT-6 (OpenAI), Gemini (Google). See the prompt log and changelog in slides 3–4.</li>
       <li>Hosting: GitHub Pages · Live votes: Firebase Realtime Database</li>
     </ul>
   </div>
@@ -361,6 +376,6 @@
 </div>
 
 <script src="js/qrcode.js"></script>
-<script src="js/deck.js?v=3"></script>
+<script src="js/deck.js?v=4"></script>
 </body>
 </html>

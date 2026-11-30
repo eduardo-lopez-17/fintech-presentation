@@ -273,3 +273,16 @@ code{background:#0c1422;padding:2px 6px;border-radius:6px}
 .ai-other{margin-top:18px;font-size:18px;color:var(--muted)}
 .ai-other b{color:var(--ink)}
 .tbc{color:var(--accent);font-weight:700;border-bottom:2px dashed var(--accent)}
+
+/* 4 AI tool cards + stacked prompts */
+.tool-grid{grid-template-columns:repeat(4,1fr);gap:20px}
+.tool-card{padding:24px}
+.tool-head h3{font-size:27px}
+.tool-card ul{font-size:19px}
+.prompt-stack{display:flex;flex-direction:column;gap:16px;min-height:0}
+.prompt-stack .prompt{flex:1}
+.prompt-stack blockquote{font-size:15px}
+.changelog{font-size:17px}
+.changelog td{padding:8px 16px}
+.prompt-stack .prompt{flex:none}
+.prompt-stack blockquote{flex:none;overflow:visible;font-size:14.5px;padding:12px 14px}
